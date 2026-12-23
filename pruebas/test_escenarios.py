@@ -42,6 +42,7 @@ def test_p1_pregunta_frecuente(bot):
 @pytest.mark.parametrize("texto,esperado", [
     ("hasta que hora esta abierto el laboratorio", "DOC-01, Art. 1"),
     ("olvidé la clave de mi cuenta", "DOC-03, Sección 2"),
+    ("no me acuerdo de mi contraseña", "DOC-03, Sección 2"),
     ("¿se puede comer dentro del laboratorio?", "DOC-01, Art. 3"),
 ])
 def test_p2_otra_forma(bot, texto, esperado):

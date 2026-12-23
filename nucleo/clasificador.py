@@ -52,7 +52,11 @@ class ClasificadorGemini:
 
         self.base = base
         self.modelo = modelo
-        self.cliente = genai.Client(api_key=clave, http_options=types.HttpOptions(timeout=20_000))
+        # Ante una falla temporal del servidor de Gemini (5xx), reintenta antes de usar las reglas
+        reintentos = types.HttpRetryOptions(attempts=3, initial_delay=1, max_delay=4, http_status_codes=[500, 502, 503, 504])
+        self.cliente = genai.Client(
+            api_key=clave, http_options=types.HttpOptions(timeout=12_000, retry_options=reintentos)
+        )
         catalogo = "\n".join(f'{f["id"]}: {f["pregunta"]}' for f in base.faqs)
         self.config = types.GenerateContentConfig(
             system_instruction=RUTA_PROMPT.read_text(encoding="utf-8").replace("{{CATALOGO}}", catalogo),
