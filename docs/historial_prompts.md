@@ -4,7 +4,7 @@
 
 | Versión | Fecha | Cambio | Motivo | Resultado de repetir la prueba |
 |---|---|---|---|---|
-| 1 | 23/12/2026 | Versión inicial (`prompt_clasificador.md`) | | Pendiente de probar con Gemini |
+| 1 | 23/12/2026 | Versión inicial (`prompt_clasificador.md`) | | P1, P3 y P9 correctas con Gemini en la app publicada |
 | 2 | | *Completar cuando corrijas una respuesta incorrecta* | | |
 
 ## Error detectado durante la construcción (búsqueda por reglas)
@@ -23,7 +23,7 @@
 - **Observado:** derivó. La traza muestra motor `reglas`, similitud 0,40 y «Gemini no disponible: ServerError».
 - **Causa:** el servidor de Gemini falló y las reglas de respaldo no reconocían esa forma de preguntar.
 - **Corrección:** hasta 3 intentos ante fallas 5xx de Gemini (`nucleo/clasificador.py`) y dos variantes nuevas en FAQ-10.
-- **Repetición:** *completar con el resultado observado en la app publicada.*
+- **Repetición (14:27):** respondió con la fuente correcta. El motor fue `gemini`, así que esta repetición no ejercitó el respaldo; la frase con reglas se comprobó en `test_p2_otra_forma`.
 
 ## Cómo reproducir el error de la búsqueda por reglas
 
