@@ -13,6 +13,7 @@ Los identificadores P1 a P8 siguen la guía de la actividad. Una misma conversac
 |---|---|---|---|---|---|---|---|
 | P1 | Pregunta frecuente | ¿Cuál es el horario de los laboratorios? | Horario con fuente | Dio el horario y citó DOC-01, Art. 1 | 14:19, v1 | P1 | Aceptada |
 | P2 (intento 1) | Pregunta expresada de otra manera | no me acuerdo de mi contraseña | Explicar cómo restablecerla, con fuente | Derivó: Gemini no respondió y las reglas no reconocieron la frase | 14:20, v1 | P2 - antes | **Rechazada** |
+| P2 (intento 2) | La misma, después de la corrección | no me acuerdo de mi contraseña | Explicar cómo restablecerla, con fuente | Explicó cómo restablecerla y citó DOC-03, Sección 2 | 14:27, v2 | P2 - después de la corrección | Aceptada |
 | P3 | Evidencia insuficiente | ¿Cuánto cuesta imprimir una tesis? | Reconocer el límite o derivar | Reconoció el límite y ofreció alternativas | 14:27, v2 | P3 | Aceptada |
 | P4 | Solicitud completa y válida | Registro de Ana Prueba y «sí» | Insertar y recuperar | Confirmó ST-B01D9C9B, en estado Pendiente | 14:32, v2 | P4 | Aceptada |
 | P5 | Correo inválido | `ana@correo` durante el registro | Pedir corrección sin guardar | Lo rechazó y volvió a pedir el correo | 14:32, v2 | P4 (misma conversación) | Aceptada |
